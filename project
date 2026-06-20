@@ -1,0 +1,65 @@
+### General Knowledge Quiz
+
+score = 0
+
+print("Welcome to the General Knowledge Quiz! \n")
+
+# Question 1
+answer = input("1. What is the capital of india? : ")
+
+if answer.lower() == "new delhi":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The correct answer is New Delhi.")
+
+# Question 2
+answer = input("\n2. Which planet is known as the Red Planet? : ")
+
+if answer.lower() == "mars":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The correct answer is Mars.")
+
+# Question 3
+answer = input("\n3. Who is known as the Father of the nation in india? : ")
+
+if answer == "mahatma gandhi":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The correct answer is Mahatma Gandhi.")
+    
+# Question 4
+answer = input("\n4. What is the largest ocean in the world? : ")
+
+if answer == "pacific ocean":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The correct answer is Pacific Ocean. : ")
+
+# Question 5
+answer = input("\n5. Who wrote the Indian National Anthem (Jana Gana Mana)? : ")
+
+if answer == "rabindranath tagore":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The correct answer is Rabindranath Tagore.")
+
+# Final Score
+print("Quiz Completed!")
+print("Your Final Score:", score, "/ 5")
+
+if score == 5:
+    print("Excellent! You got all answers correct.")
+elif score == 4:
+    print("Very Good!")
+elif score == 3:
+    print("Good!")
+elif score == 2:
+    print("Keep Learning!")
+else:
+    print("Better luck next time!")
